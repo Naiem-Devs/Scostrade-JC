@@ -1,0 +1,208 @@
+/* Big screen :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+	.header__wrapper nav ul li a {
+		font-size: 14px;
+	}
+
+	.header__wrapper {
+		gap: 30px;
+	}
+
+	.header__wrapper nav ul {
+		gap: 16px;
+	}
+
+	.logo-area {
+		max-width: 127px;
+	}
+
+	.header__login a.thm_btn {
+		font-size: 14px;
+		padding: 12px 18px;
+	}
+
+	.header__login a {
+		font-size: 14px;
+	}
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+	.header__wrapper nav {
+	}
+	.header__wrapper nav ul li a {
+		font-size: 12px;
+	}
+
+	.header__wrapper {
+		gap: 16px;
+		padding: 15px;
+	}
+
+	.header__wrapper nav ul {
+		gap: 13px;
+	}
+
+	.logo-area {
+		max-width: 127px;
+	}
+
+	.header__login a.thm_btn {
+		font-size: 12px;
+		padding: 12px 14px;
+	}
+
+	.header__login a {
+		font-size: 12px;
+	}
+
+	.header__login {
+		gap: 10px;
+	}
+
+	h1 {
+		font-size: 40px;
+	}
+
+	.f-80 {
+		font-size: 60px;
+	}
+
+	.app__content {
+		margin-bottom: 0;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	:root {
+		--f18: 18px;
+		--f20: 20px;
+		--f22: 22px;
+		--f24: 24px;
+		--f28: 22px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 28px;
+		--f40: 30px;
+		--f48: 32px;
+	}
+
+	.mobile-menu {
+		max-width: 400px;
+		border-top-right-radius: 16px;
+	}
+	h1 {
+		font-size: 40px;
+	}
+
+	.hero__content h1 {
+		font-size: 60px;
+	}
+
+	.f-80 {
+		font-size: 40px;
+	}
+	.box__content {
+		flex-direction: column-reverse;
+		max-width: 500px;
+	}
+
+	.app__content {
+		margin: auto;
+	}
+	.hero__content {
+		text-align: center;
+	}
+
+	.hero__content p {
+		margin-inline: auto;
+	}
+
+	.section__content {
+		text-align: center;
+	}
+
+	.max-500 {
+		margin-inline: auto;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 20px;
+		--f24: 20px;
+		--f28: 22px;
+		--f30: 22px;
+		--f32: 24px;
+		--f36: 24px;
+		--f40: 28px;
+		--f48: 28px;
+	}
+	h1 {
+		font-size: 32px;
+	}
+
+	.hero__content h1 {
+		font-size: 36px;
+	}
+
+	.f-80 {
+		font-size: 32px;
+	}
+	.box__content {
+		flex-direction: column-reverse;
+		max-width: 500px;
+	}
+
+	.app__content {
+		margin: auto;
+	}
+	.hero__content {
+		text-align: center;
+	}
+
+	.hero__content p {
+		margin-inline: auto;
+	}
+
+	.section__content {
+		text-align: center;
+	}
+
+	.max-500 {
+		margin-inline: auto;
+	}
+	.Powered-text span {
+		display: block;
+		margin-bottom: 20px;
+	}
+
+	.hero-area {
+		padding: 190px 0 100px;
+	}
+	.box__content > div {
+		padding: 40px;
+	}
+
+	.app-area.top_space {
+		padding-top: 360px;
+	}
+	.box__content > div {
+		padding: 40px;
+	}
+
+	.app-area.top_space {
+		padding-top: 360px;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}
